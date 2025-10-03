@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Alice", "email": "alice@example.com", "profile": {"age": 25, "bio": "Loves hiking and reading."}},
+  {"id": 2, "name": "Bob", "email": "bob@example.com", "profile": {"age": 30, "bio": "Enjoys painting and cycling."}},
+  {"id": 3, "name": "Charlie", "email": "charlie@example.com", "profile": {"age": 28, "bio": "Avid gamer and coder."}},
+  {"id": 4, "name": "Diana", "email": "diana@example.com", "profile": {"age": 22, "bio": "Music enthusiast and traveler."}},
+  {"id": 5, "name": "Ethan", "email": "ethan@example.com", "profile": {"age": 35, "bio": "Foodie and movie buff."}},
+  {"id": 6, "name": "Fiona", "email": "fiona@example.com", "profile": {"age": 27, "bio": "Yoga lover and writer."}},
+  {"id": 7, "name": "George", "email": "george@example.com", "profile": {"age": 32, "bio": "Tech geek and photographer."}},
+  {"id": 8, "name": "Hannah", "email": "hannah@example.com", "profile": {"age": 29, "bio": "Gardener and animal lover."}},
+  {"id": 9, "name": "Ian", "email": "ian@example.com", "profile": {"age": 24, "bio": "Runner and chess player."}},
+  {"id": 10, "name": "Julia", "email": "julia@example.com", "profile": {"age": 26, "bio": "Blogger and swimmer."}}
+]
