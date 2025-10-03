@@ -52,7 +52,6 @@ node run-all.js
 ```
 
 This will launch Service 1, Service 2, and the Gateway in parallel, with color-coded output for each.
-If any service or the gateway is missing its dependencies, they will be installed automatically before starting.
 
 ---
 
